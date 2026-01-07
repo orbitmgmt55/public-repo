@@ -1,0 +1,1 @@
+"main.yml": r"^[ \t]*{}_TAG:(?:\s*\r?\n(?:^[ \t]+.*\r?\n)*?^[ \t]+(?:description:.*\r?\n)?[ \t]+default:\s*(\d+\.\d+\.\d+|develop|release-\d{{4}}-\d{{2}}-\d{{2}})|[ \t]+default:\s*(\d+\.\d+\.\d+|develop|release-\d{{4}}-\d{{2}}-\d{{2}})\s*\r?\n(?:^[ \t]+.*\r?\n)*?^[ \t]+description:.*)"
